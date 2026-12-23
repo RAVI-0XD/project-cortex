@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca5a21287eb61bc4c926202556e95f64, type: 3}
+  m_Name: Test Placeable Object
+  m_EditorClassIdentifier: 
+  prefab: {fileID: 7710184867230346030, guid: af1f0ac49bd82864aad14990bb5bcb42, type: 3}
+  spawnMinimum: 0.495
+  spawnMaximum: 0.505
+  randomRotation: 1
+  verticalOffset: 0.25

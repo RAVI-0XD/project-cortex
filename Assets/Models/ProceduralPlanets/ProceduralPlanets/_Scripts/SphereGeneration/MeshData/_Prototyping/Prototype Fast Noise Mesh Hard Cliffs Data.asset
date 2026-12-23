@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 393f53029eb829a4e9b04e298cf5557b, type: 3}
+  m_Name: Prototype Fast Noise Mesh Hard Cliffs Data
+  m_EditorClassIdentifier: 
+  offsetSeed: 4096
+  offset: {x: 0, y: 0, z: 0}
+  offsetScale: 12
+  offsetFrequency: 6
+  noiseSeed: 65536
+  noiseFrequency: 0.314
+  noiseType: 2
+  rotationType: 0
+  fractalType: 0
+  distanceFunction: 0
+  returnType: 0
+  domainType: 0
+  noiseOctaves: 8
+  lacunarity: 2
+  gain: 0.5
+  weight: 0.5
+  pingPong: 2
+  jitter: 1
+  domainWarpAmplitude: 1
