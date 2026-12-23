@@ -1,0 +1,234 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-6911518767274795718
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Mat_Planet_07_Solara
+  m_Shader: {fileID: 4800000, guid: f73e135273e3b9340b99a16e81224d17, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - Main_Texture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Mask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Normal:
+        m_Texture: {fileID: 2800000, guid: d4fe2170d9c05d240b989ce266ce40fa, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_1:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_2:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_27702DC5:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_46264C74:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_6E08869E:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_810c6a73474d4aec9fda256cb3ba3016:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_93FF08EA:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_A855A3E6:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_AB5E4101:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 7fb69ab36a1c7ef43b852c5c5d2f826b, type: 3}
+        m_Scale: {x: 4, y: 4}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 7fb69ab36a1c7ef43b852c5c5d2f826b, type: 3}
+        m_Scale: {x: 4, y: 4}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - Ambient_Occlusion: 1
+    - Metallic: 0.05
+    - Smoothness: 0.35
+    - Tiling: 0.125
+    - Vector1_1: 1
+    - Vector1_10: 1
+    - Vector1_115539D6: 0.5
+    - Vector1_1F249AC: 0.5
+    - Vector1_2: 1
+    - Vector1_3: 1
+    - Vector1_4: 1
+    - Vector1_4FEF7C7C: 0.5
+    - Vector1_5: 1
+    - Vector1_54C590EA: 0.5
+    - Vector1_582c00456b0a48c58a949edb45fda0eb: 1
+    - Vector1_5A3B8A18: 1
+    - Vector1_5D34A404: 1
+    - Vector1_6: 1
+    - Vector1_6B2B8B05: 0.5
+    - Vector1_7: 1
+    - Vector1_72242f7e7bf64586ac9569d519d605c9: 1
+    - Vector1_8: 1
+    - Vector1_9: 1
+    - Vector1_A5C6ABAE: 0.5
+    - Vector1_C31029D9: 1
+    - Vector1_DB595CFC: 0.5
+    - Vector1_E2250D4B: 0.5
+    - Vector1_EDA0569C: 0.5
+    - Vector1_F8DC7000: 0.5
+    - _AlphaClip: 0
+    - _Blend: 2
+    - _BumpScale: 1
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _DetailAlbedoMapScale: 1
+    - _DetailNormalMapScale: 1
+    - _DstBlend: 0
+    - _EnvironmentReflections: 1
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _Metallic: 0.2
+    - _NoiseScale: 2.8
+    - _OcclusionStrength: 1
+    - _Parallax: 0.005
+    - _PlanetRadius: 8
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _ReceiveShadows: 1
+    - _Smoothness: 0.2
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _Surface: 0
+    - _WorkflowMode: 1
+    - _ZWrite: 1
+    m_Colors:
+    - Albedo: {r: 0.92, g: 0.48, b: 0.24, a: 1}
+    - Color_C60BDE58: {r: 0.9811321, g: 0.9811321, b: 0.9811321, a: 1}
+    - Color_DF06A425: {r: 0.9811321, g: 0.9811321, b: 0.9811321, a: 1}
+    - Color_E85BD729: {r: 0.9811321, g: 0.9811321, b: 0.9811321, a: 1}
+    - Tiling: {r: 1, g: 1, b: 0, a: 0}
+    - Vector2_1: {r: 0, g: 0, b: 0, a: 0}
+    - Vector2_2: {r: 1, g: 1, b: 0, a: 0}
+    - Vector2_3: {r: 0, g: 0, b: 0, a: 0}
+    - Vector2_4: {r: 1, g: 1, b: 0, a: 0}
+    - Vector2_5: {r: 0, g: 0, b: 0, a: 0}
+    - Vector2_7c961df6e06842228a850d043f083c49: {r: 1, g: 1, b: 0, a: 0}
+    - Vector2_a1eba209491442a69fe4d5360c88e695: {r: 4, g: 4, b: 0, a: 0}
+    - Vector2_a1eba209491442a69fe4d5360c88e695_1: {r: 0, g: 0, b: 0, a: 0}
+    - Vector2_a1eba209491442a69fe4d5360c88e695_2: {r: 4, g: 4, b: 0, a: 0}
+    - Vector2_a1eba209491442a69fe4d5360c88e695_3: {r: 0, g: 0, b: 0, a: 0}
+    - Vector2_a1eba209491442a69fe4d5360c88e695_4: {r: 4, g: 4, b: 0, a: 0}
+    - Vector2_a1eba209491442a69fe4d5360c88e695_5: {r: 0, g: 0, b: 0, a: 0}
+    - _AtmoTint: {r: 1, g: 0.62, b: 0.32, a: 1}
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _HighColor: {r: 0.48, g: 0.28, b: 0.22, a: 1}
+    - _LowColor: {r: 0.58, g: 0.24, b: 0.14, a: 1}
+    - _MidColor: {r: 0.84, g: 0.42, b: 0.22, a: 1}
+    - _NightGlowColor: {r: 0, g: 0, b: 0, a: 1}
+    - _Offset: {r: 0, g: 0, b: 0, a: 0}
+    - _PeakColor: {r: 0.94, g: 0.82, b: 0.74, a: 1}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
